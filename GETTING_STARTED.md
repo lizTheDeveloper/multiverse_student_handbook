@@ -64,6 +64,16 @@ Links expire after 24 hours. Request a new one anytime.
 → **[Browse classes](https://themultiverse.school/classes)** - All classes by track
 → **[Learning tracks](https://themultiverse.school/paths)** - Curated sequences of classes
 
+### "My membership should cover this class, but it won't let me enroll"
+Two rules decide whether a membership gets you a seat in a live class. The class page or your dashboard tells you which one you hit:
+- **Live classes are part of the $500/mo tier.** It goes by what you actually pay. The $250/mo tier gets you recordings, curriculum and tools, but not a seat in live classes. To join one live class, buy it from its page.
+- **Every session has to fall inside a period you've already paid for.** If your membership is paid through November 30, it doesn't cover a class that runs into December, even if your subscription will renew. Once the renewal goes through, you can enroll. Or buy the class.
+
+Still stuck? Email [aethrix@themultiverse.school](mailto:aethrix@themultiverse.school) with the class name.
+
+### "Someone introduced me to another member. What is this?"
+Staff sometimes introduce two members who could help each other, in a small private chat room plus one email to you both. To find good matches, our introducer (chorus) reads what you post in the Founding Federation and Job Search rooms about your own work, and the résumé or portfolio link on your profile if you added one. It never uses anything about health, disability, legal matters, housing, money trouble or scholarships, and a person on staff reads and sends every intro. Nothing goes out on its own. Don't want introductions? Reply to the intro email and say so, or close your door in campus's introduction settings. We won't introduce you again.
+
 ### "I'm struggling with the material"
 → **[When You're Struggling](part2/when-youre-struggling.md)**
 → **[Asking for Help](part2/mutual-aid-in-action.md)**

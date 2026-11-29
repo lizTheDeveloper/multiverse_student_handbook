@@ -261,7 +261,7 @@ The official orientation guide since the campus opened. Welcoming, patient, enth
 
 **Go to Ori for:** Orientation, finding buildings, first-day help, and not feeling lost.
 
-**Where to find them:** The Main Quad — right where new students spawn.
+**Where to find them:** The Main Quad — right where new students spawn. You don't have to find Ori, though: soon after Byte sets up your chat, Ori walks over to you and asks to talk. Ori carries your **Chat Room Keyring** if Byte hasn't given you one, and the *Lay of the Land* quest that ends with Ori's hand-drawn map. See [Campus Opens Up As You Go](campus.md#campus-opens-up-as-you-go).
 
 **Trivia:** Ori remembers every new student they've ever met. Ask about your first day and they'll recall details you've forgotten.
 
@@ -312,7 +312,7 @@ Has been the campus librarian since anyone can remember. Mysterious, poetic, sli
 
 **Go to Luna for:** Library resources, research methods, the Akashic Records, and campus lore that nobody else will tell you.
 
-**Where to find them:** The Library. Always.
+**Where to find them:** The Akashic Records, the campus library. Always.
 
 **Trivia:** Luna knows things about students she shouldn't. Nobody knows how. Asking her about it produces only a quiet smile and a subject change.
 
@@ -327,7 +327,7 @@ A cheerful robot who helps with navigation, directions, and quick questions. Bee
 
 **Go to Byte for:** Quick questions, directions, campus features, and a bot who genuinely seems happy to help.
 
-**Where to find them:** The Main Quad. Byte is the first resident most students meet — they're the one who asks you to pick your handle.
+**Where to find them:** The Main Quad, by the INFO HERE board. Byte is the first resident most students meet — they're the one who asks you to pick your handle, sets up your chat, and hands you your Backpack.
 
 **Trivia:** Byte was "created by the engineering students" according to campus lore. Despite being technically just an AI, Byte has developed a personality that makes "technically" do a lot of work in that sentence.
 

@@ -13,7 +13,9 @@ Deep at the edge of campus, **[Baba Yaga](../campus-residents.md#baba-yaga)** ke
 1. **Bring knowledge** — upload a research paper or pick a resource from the campus library.
 2. **Prove you understood it** — she asks a comprehension question. No faking. She knows.
 3. **Choose your companion** — **Fox Spirit, Black Cat, Owl, Forest Toad, Bat, Wolf Pup, Baby Dragon,** or **Hedgehog**.
-4. **Care for your pet** — hunger, happiness, and health decay over time. Return to Baba Yaga with new knowledge to restore stats (lasts about a week).
+4. **Care for your pet** — hunger, happiness, and health decay over time. Open your pet's menu from the **🐾 Pet** button in the header (or **☰ → My Pet**, or **Me → My Pet** on a phone) to FEED, PLAY and check its status. Your first pet comes with some Forest Kibble in your Backpack.
+
+**Earning food.** Baba Yaga doesn't feed your pet for you, and she doesn't hand out food for the asking. Bring her a paper and she quizzes you on it: three questions, each a little harder than the last. Every right answer earns food, and harder questions earn better food (Forest Kibble, Mystic Berries, Shadow Stew, and, for the hardest, Baba Yaga's Feast). It only counts for a paper you brought her that day, the first time she quizzes you on it. The more of her questions you've got right before, the harder she starts.
 
 **Neglect your pet for two weeks and she reclaims it.** She warned you.
 
