@@ -45,6 +45,26 @@ If someone sends you an **invite link**, clicking it creates your account on the
 
 Every time Campus loads, you'll see a retro terminal-style "BIOS boot" sequence — memory checks, population census, module loading, ending with **"BREACH SUCCESSFUL — WELCOME TO THE MULTIVERSE."** It can't be skipped; it clears when loading finishes. Most regulars have grown fond of it.
 
+## Campus Opens Up As You Go
+
+The first time you arrive, campus is quieter than it will be later. Menus, the map and most of your chat rooms aren't there yet. That's on purpose, not a bug: residents hand you **keys** as you meet them, and each key opens part of campus. Every key lands in your Backpack and stays there. Nobody can take one back, and you can't drop one by accident.
+
+| Key | Who gives it | What it opens |
+|---|---|---|
+| **Byte's Backpack** | [Byte](campus-residents.md#byte), the first time anyone hands you anything | Your Backpack (inventory). Byte's *Look in Your Bag* quest asks you to open it once. |
+| **Chat Room Keyring** | [Byte](campus-residents.md#byte) when you finish *Where Do I Talk?* (post in your class room), or [Ori](campus-residents.md#ori) when they come over to meet you | The rest of your chat rooms, your Recordings, and your chat profile. Your own class rooms work before this. |
+| **Ori's Hand-Drawn Map** | [Ori](campus-residents.md#ori), when you finish *Lay of the Land* (visit three places Ori points you to) | The minimap, the full map (**M**), and the **Go To** menu |
+| **Problem Board Pass** | A class host in your class call, or Ori's *Go Say Hello* quest, whichever comes first | The Problem Board: pin up what's stuck, and see what's stuck for everyone else |
+| **Dorm Key** | The *Your Door* quest | My Desk, My Room, My Neighborhood and the Housing tab |
+
+Meeting some residents opens things too: [Emma Goldman](campus-residents.md#emma-goldman) opens Meetups, the Calendar and the Radio; [Buck](campus-residents.md#buck) opens the Bounty Board; [Luna](campus-residents.md#luna) opens Book Club; chorus ([Murmur](campus-residents.md)) opens Connections; and hive ([The Swarm](campus-residents.md)) opens Projects. When something new opens, a **New:** moment tells you what it is.
+
+**You won't be left waiting.** If you aren't in a live class, Byte hands you the Keyring as soon as your chat account is set up, so there's never a quest you can't finish. Soon after Byte sets you up, [Ori](campus-residents.md#ori) walks over and asks to talk (Talk / Not now). Say yes when you're ready: that's how you get the Keyring if you don't have it yet, and how the map comes next.
+
+If you were on campus before keys existed, you already hold all of them, plus a **Founding Resident Pin**.
+
+**Using the handbook as a new student?** Some pages here mention menus you don't have yet. If a button isn't where the handbook says, you probably haven't been handed that key. Keep going with Byte and Ori.
+
 ### Trouble Logging In?
 
 - Your Campus login email is whatever you used to sign up. Check your Stripe receipt if unsure.
@@ -66,7 +86,10 @@ Every time Campus loads, you'll see a retro terminal-style "BIOS boot" sequence 
 | **Calendar** | Calendar, Meetups, Recordings, Friendship Hall |
 | **To-Do** | Quests, Bounty Board |
 | **People** | Connections, Quiet Mode toggle |
+| **🐾 Pet** | Your pet's menu, once you have one ([Creatures](campus/creatures.md)) |
 | **☰ Hamburger** | Everything above with full text labels |
+
+Most of these appear only once you hold the key that opens them. See [Campus Opens Up As You Go](#campus-opens-up-as-you-go).
 
 ---
 
@@ -75,7 +98,7 @@ Every time Campus loads, you'll see a retro terminal-style "BIOS boot" sequence 
 1. **Just walk around.** The map is dense with things to find.
 2. **Talk to [residents](campus-residents.md).** They remember you. Conversations get richer over time.
 3. **Turn on your camera** when you bump into someone. [Proximity chat](campus/video-chat.md) is, by most accounts, the best thing here.
-4. **Press M** if you're lost. Click a building to auto-walk there.
+4. **Press M** if you're lost (once Ori has given you the map). Click a building to auto-walk there.
 5. **Use Smart Go** to get to class. It knows where you need to be.
 6. **Your desk is home base** — Go To → My Desk.
 7. **Campus chat = Matrix chat.** Same system, same people.

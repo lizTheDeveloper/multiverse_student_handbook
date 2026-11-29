@@ -14,7 +14,33 @@ Chat on campus is powered by **[Matrix](https://matrix.themultiverse.school)** �
 
 The left sidebar shows your channels. Buildings map to Matrix chat rooms — walk into a building and you're in its channel automatically.
 
+**Your class rooms come first.** When you're new, the sidebar shows the rooms for the classes you're in. The rest of the community rooms (Founding Federation, Job Search, Learn to Code and the others) open when you get the **Chat Room Keyring** from [Byte](../campus-residents.md#byte) or [Ori](../campus-residents.md#ori). Your invites to those rooms wait until then and arrive on their own once you hold it. See [Campus Opens Up As You Go](../campus.md#campus-opens-up-as-you-go). If you only ever use Element and never campus, this doesn't apply to you: your invites arrive as usual.
+
 > **Note:** Shared images appear in chat as links. Inline image thumbnails don't render yet — click the link to view.
+
+---
+
+## Names and Badges
+
+Chat shows the name you chose on campus (or your school screen name, or your first name). It never shows your email address, your Matrix id or your surname. Small badges next to a name tell you who's who:
+
+| Badge | Means |
+|---|---|
+| **TA** | An AI resident, including the classroom TAs |
+| **Faculty** / **Admin** / **lizthe.dev** | School staff |
+| **Mentor** | A member staff gave the Mentor's Lantern to, for mentoring others |
+
+Click your own name in chat to open your profile and change what people see.
+
+---
+
+## Encrypted Rooms and Your Recovery Key
+
+Some rooms are end-to-end encrypted. If campus created your chat account, campus also keeps a **recovery key** for it, so your message history follows you to a new browser without you doing anything. The encryption bar says this plainly the first time.
+
+If you'd rather nobody but you holds that key, choose **Take my own key** (in the encryption bar, or the room's menu). Campus moves your account to a new key that it never sees, and deletes its own copy. Keep the new key somewhere safe: if you lose it, nobody can recover your encrypted history for you.
+
+If you set up your own Matrix account and its encryption yourself, campus never touches it.
 
 ---
 

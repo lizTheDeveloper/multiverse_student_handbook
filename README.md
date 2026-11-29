@@ -97,7 +97,9 @@ The Founding Federation is our intensive drop-in program — daily sessions, Mon
 - **Go to Market** — daily standup focused on launching, getting to revenue, and building your business
 - **Make and Do Hour** — daily session focused on building, creating, and learning the craft
 
-Each cycle starts with **Week 0**, where everyone is together; on Thursday of that week you choose the branch that fits your goals, and the two branches run side by side for Weeks 1–2. Then there's an off week before the next cycle. Both are live, hands-on, and community-driven. Scholarship students attend these regularly as part of their participation expectations.
+Each cycle starts with **Week 0**, one shared class for everyone, with both teachers. You don't pick anything in Week 0: the teachers place you on Go to Market or Make and Do for Weeks 1–2 and tell you which before Week 1 starts. From the first day of Week 1 you can see your track on your [Founding Federation home](https://themultiverse.school/founding-federation/home), and pick or switch there if it stops fitting. Then there's an off week before the next cycle. Both are live, hands-on, and community-driven. Scholarship students attend these regularly as part of their participation expectations.
+
+**Your season.** Starting with Winter 2027, everyone who joins the Founding Federation in the same quarter is one group (Founding Federation: Winter 2027, Spring 2027, and so on), with its own chat room in the Founding Federation space. When you're invited to the Founding Federation, you're invited to your season's room too.
 
 ---
 

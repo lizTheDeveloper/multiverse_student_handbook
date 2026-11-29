@@ -30,7 +30,9 @@ Walk into the theater building and sit down. Watch things together. The shared e
 
 ## DJ Sessions
 
-Someone plays music, everyone vibes. Walk to the DJ booth area. Sometimes spontaneous, sometimes scheduled. Check the calendar.
+Someone plays music, everyone vibes. Open the **radio** in the top bar and look under **Live now**: every DJ set on air anywhere on campus is listed there, and you can listen from wherever you are and request a song. Walk up to the DJ and the set gets louder; it walks with them. Freakscene Radio is on the dial too.
+
+**Want to DJ?** [Emma Goldman](../campus-residents.md#emma-goldman)'s *Take the Booth* quest asks you to run two meetups. Do that and she gives you a Synchrony Crystal, which lets you **Go live as DJ** from the radio. The booth has two decks, a mixer, and an easy mode if you've never done this before.
 
 ---
 
