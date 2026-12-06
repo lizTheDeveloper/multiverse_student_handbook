@@ -32,7 +32,7 @@ Welcome to The Multiverse School Handbook. This guide helps you find what you ne
 - **`/paths`** - Your track dashboards — see progress, upcoming sessions, what's next
 - **`/dashboard`** - Your enrolled classes, schedule, and quick links
 - **`/curriculum/<slug>/`** - Course materials (available after enrolling in a class)
-- **`/x/`** - Class day companions — interactive tools that go with each session
+- **`/companions/`** - Class day companions — the page for each session, with the day's plan, where the class is up to, and a way to ask the teacher something privately (some older companions still live at `/x/`)
 - **`/tools/`** - Self-paced workbenches and learning tools you can use anytime
 - **`/handbook`** - This handbook
 - **`/resources`** - Community Resource Commons — find and share mutual aid resources

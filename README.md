@@ -99,6 +99,8 @@ The Founding Federation is our intensive drop-in program — daily sessions, Mon
 
 Each cycle starts with **Week 0**, where everyone is together; on Thursday of that week you choose the branch that fits your goals, and the two branches run side by side for Weeks 1–2. Then there's an off week before the next cycle. Both are live, hands-on, and community-driven. Scholarship students attend these regularly as part of their participation expectations.
 
+**Your Federation posts and the zine.** When you share your own work in the Founding Federation chat rooms, it may be featured in the [Multiverse Zine](https://themultiverse.school/i/newsletter), the school's newsletter. If you'd rather it wasn't, press **Withdraw** under "The Multiverse Zine" on your [Federation home page](https://themultiverse.school/founding-federation/home). From then on nothing you share there goes in the zine (issues already out stay as they are), and **Feature me again** undoes it. This only covers the two Federation rooms: posts in other rooms, private messages, Show Day cards, class notes, and anything about health, legal, housing or money trouble are never featured unless you've said yes.
+
 ---
 
 ## Pricing & Access
