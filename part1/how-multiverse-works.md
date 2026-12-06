@@ -388,7 +388,7 @@ Scholarships exist for people who need them. They come with participation expect
 ### On the Site
 
 - **[Your curriculum](https://themultiverse.school/dashboard)** - Course materials available after enrollment, accessed through the site
-- **Class day companions** - Interactive tools that accompany each class session — exercises, references, and hands-on activities. Linked from each class on your [path dashboard](https://themultiverse.school/paths)
+- **Class day companions** - Interactive tools that accompany each class session — exercises, references, and hands-on activities. Linked from each class on your [path dashboard](https://themultiverse.school/paths). During class, a companion shows which part the class is on right now. **Raise something** sends the teacher a question, an ethics concern, or an "I'm stuck" — only the teacher sees it, and you can tick **Don't show my name**
 - **Interactive tools** - Self-paced workbenches you can use anytime, even outside of class. Linked from your [path dashboard](https://themultiverse.school/paths)
 - **[Community Resource Commons](https://themultiverse.school/resources)** - Community-contributed resource library for mutual aid — find resources, contribute your own
 
