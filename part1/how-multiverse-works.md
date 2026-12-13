@@ -309,6 +309,8 @@ The point is:
 
 Scholarships exist for people who need them. They come with participation expectations — showing up to Go to Market standup or Make and Do Hour, staying engaged with the community. If you need financial help, apply. No shame.
 
+**What the form asks for.** Besides your name and situation, the [scholarship form](https://themultiverse.school/forms/scholarship) asks for your **LinkedIn profile** and your **GitHub profile** (both required), and how excited you are about using AI, on a scale of 1 to 10. The links have to be real: a link that isn't a LinkedIn or GitHub profile, or a GitHub username that doesn't exist, gets sent back so you can fix it. If you don't have one yet, make it first. A free account is enough, and there's no "I don't have one" option. If the name on your profile doesn't match the name you typed (a nickname, a chosen name, a blank GitHub name), that's fine. It won't stop your application.
+
 **Prices are stated upfront.** No hidden escalation. No bait-and-switch. See the full [Support & Pricing](https://themultiverse.school/support) page.
 
 **No shame around money.** This is mutual aid, not extraction.

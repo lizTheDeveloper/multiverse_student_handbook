@@ -24,6 +24,14 @@ When a teacher starts a lecture: live video broadcast, **live captions** (real-t
 
 ---
 
+## During Class
+
+**The class timer.** When your teacher sets a timer ("Pair up and build the parser, 15 minutes"), it shows at the top of your screen with what it's for, the time left, and sometimes a link to the assignment. It follows you if you head to a breakout room or wander off across campus. When you're ready to come back, click **Warp back to class**. At zero it says *Time's up*, and the warp button stays.
+
+**Class TAs.** Your teacher can make someone a TA for that class. A TA has a purple **TA** badge on their call tile and next to their name in chat while the class runs. It's for that one class, so it doesn't show on the map. When the class ends, every TA gets a **Class TA** trophy to keep. If you've been helping people out, that might be you.
+
+---
+
 ## After Class
 
 Recordings are saved automatically. AI-generated notes and Q&A may be available to review depending on the lecture setup. Check Calendar → Recordings.
