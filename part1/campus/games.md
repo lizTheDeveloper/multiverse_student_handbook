@@ -16,6 +16,12 @@ Spooky exploration through eerie back hallways behind the campus buildings. How 
 
 ---
 
+## The Arcade
+
+Three high-score cabinets, each run by its own character: **Pedge-A-Bobble** (Pedgehog), **Pippin's Pipes** (Pippin) and **Blizzard Run** (the Yeti). Every finished run earns you a gem, up to **3 gems a day across all three cabinets**, so play whichever one you like best rather than grinding all of them. Take the top score on a cabinet's board away from someone else and there's a bigger prize, once per game each cohort.
+
+---
+
 ## The Zeppelin
 
 A flying airship event. When it's boarding, the Smart Go button shows **"Board Zeppelin"** — click it to auto-walk to the dock. The Zeppelin lifts off, floats over campus, and everyone aboard can [video-chat](video-chat.md) with the view below. Don't miss a boarding if you see one.

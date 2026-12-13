@@ -150,6 +150,20 @@ Not by completing assignments. Not by getting grades. By creating and sharing.
 
 **This is valuable.** You taught yourself AND taught others.
 
+### Show Day
+
+Each Founding Federation cohort ends with **Show Day**, on the last Thursday of the cohort, where everyone shares a release of what they built. Sign up at [themultiverse.school/show-day](https://themultiverse.school/show-day) when you're logged in.
+
+The sign-up asks you to pick **A or B**:
+- **A: the project is the product.** People use it or pay for it, and it works without you there.
+- **B: the project is the proof of what you can do.** People hire you, and they can reach you.
+
+Then, whichever you picked: your project name and version (most of us are v0.1.0, and that's fine), a link, what it is in one sentence, where people can see it, what works right now, what doesn't work yet, your ask and your offer. It saves as you type, and you can edit it until your turn.
+
+You can present live (with or without sharing your screen) or send a 2 to 3 minute video if you can't make it. If you're demoing live, record a 60 to 90 second backup of it working. Live demos break. If yours does, play the recording and keep going.
+
+When someone else is sharing, give them feedback on the same page: one thing that works, one thing you'd change, or an answer to their ask. "It's cool" doesn't help anybody. Your feedback goes to the presenter, not the room. You can hide your name from the presenter; the Show Day hosts still see who wrote it.
+
 ### "I Don't Know Enough to Share"
 
 **Wrong.**
