@@ -41,6 +41,20 @@ Welcome to The Multiverse School Handbook. This guide helps you find what you ne
 - **[`/privacy`](https://themultiverse.school/privacy)** - Privacy policy
 - **[campus.themultiverse.school](https://campus.themultiverse.school)** - The spatial virtual world
 
+### Your Dashboard, Top to Bottom
+Your [dashboard](https://themultiverse.school/dashboard) got simpler. It now shows four things, in this order:
+
+1. **Your path** - The path you chose, with a **Continue your path** button that takes you straight to it, and a small **Switch** link if you want a different one. Haven't picked? You'll see **Choose your path** instead. It's free and you can change it any time.
+2. **Today** - Today's schedule, your daily standup, and anything waiting for you to work on.
+3. **Your classes** - Each class has buttons: **Join** (the video room), **Materials**, **Recordings**, and **Chat** (your class chat room, which opens on campus). A class only shows the buttons it has, so one with no recordings yet has no Recordings button.
+4. **More** - A folded section at the bottom: upcoming classes, past classes and their recordings, your membership, and your account (profile, purchases, billing, timezone). Click it to open it. It remembers whether you left it open.
+
+**Can't find something that used to be on your dashboard?** Nothing was removed. It's under **More**.
+
+**If a recording won't play**, you'll see "This recording will not load right now." Try again in a few minutes, and write to us if it keeps happening.
+
+**Ask Byte (not on for students yet).** Staff are trying out a box at the very top of the dashboard where you can ask [Byte](part1/campus-residents.md#byte) for what you need in your own words. If you don't see it, it hasn't been turned on for you yet. Nothing on the dashboard depends on it.
+
 ### How to Log In
 **themultiverse.school** uses **magic links** — no password to remember.
 1. Enter your email at login

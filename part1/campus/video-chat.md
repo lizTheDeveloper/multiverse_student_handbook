@@ -42,6 +42,7 @@ Calls can have **live captions** (real-time transcription) and **recording**. Re
 - **Turn on your camera.** Proximity chat with faces is a fundamentally different experience than voice-only. Most regulars keep it on.
 - **Set your [presence status](avatar.md#presence-status)** if you need heads-down time. Focus mode (🟣) tells everyone you're working.
 - **The [social battery](avatar.md#social-battery)** lets you control how calls affect your energy. Introvert mode drains slowly; Extreme Introvert makes you invisible entirely.
+- **Can't hear anyone, or they can't hear you?** Tell [Ori](../campus-residents.md#ori). Ori will point at the call settings button on your screen, where you pick the microphone and speaker you're really using. If that doesn't do it, refresh the page and rejoin.
 
 ---
 
