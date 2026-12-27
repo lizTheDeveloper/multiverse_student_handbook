@@ -259,6 +259,10 @@ Arrived on campus carrying two suitcases — one full of books, the other full o
 
 The official orientation guide since the campus opened. Welcoming, patient, enthusiastic. Remembers every new student they've met. Always has a tip. If you're new and don't know where to start, Ori is your first conversation.
 
+**Ori will show you, not just tell you.** Can't find the mute button, the camera, screen share, your class chat, the class call, or a menu? Tell Ori. Instead of describing where it is, Ori points at it on your own screen: the button gets a ring around it, with a short note from Ori beside it saying what to do. Click **Got it** when you're done, or **Show me again**. If the thing you're after hasn't been unlocked for you yet, Ori's note says so and tells you who to see to get it. On a phone, Ori takes you to the right tab first, and says so plainly when something only works on a computer (screen sharing, for one). You can reach Ori from anywhere on campus: open the **☰ menu** and pick **Ask Ori** under People. It appears once you've met Ori.
+
+*Coming, not here yet:* Ori is also learning to answer help questions in Matrix chat. That isn't switched on. For now, ask in your class room, or ask Ori on campus.
+
 **Go to Ori for:** Orientation, finding buildings, first-day help, and not feeling lost.
 
 **Where to find them:** The Main Quad — right where new students spawn.
@@ -324,6 +328,8 @@ Has been the campus librarian since anyone can remember. Mysterious, poetic, sli
 > *"Created by the engineering students. Technically just an AI. Emphasis on 'technically.'"*
 
 A cheerful robot who helps with navigation, directions, and quick questions. Beeps occasionally. Loves learning new things about humans. The first NPC most students meet — Byte is the one who asks you to pick your handle when you first arrive.
+
+*Being tried out by staff:* an **Ask Byte** box on your [school dashboard](https://themultiverse.school/dashboard), so you can ask Byte for a link or a class without coming to campus. It isn't on for students yet. If there's no box at the top of your dashboard, that's why.
 
 **Go to Byte for:** Quick questions, directions, campus features, and a bot who genuinely seems happy to help.
 
